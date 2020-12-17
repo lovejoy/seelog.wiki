@@ -24,6 +24,9 @@ router.Use(func(c *gin.Context) {
 	seelog.DeleteTraceId()
 }})
 ```
+
+go func 的结合
+
 去除日志中的路径
 
 在编译脚本中加入类似下面的逻辑
